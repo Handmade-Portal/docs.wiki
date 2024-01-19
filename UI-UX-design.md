@@ -1,4 +1,4 @@
-# Макет в Figma
+## Макет в Figma
 
 [Ссылка на макет](https://www.figma.com/file/kaNDpa2W2Ct81aVAnTiRh8/Basic-Structure?type=design&node-id=0%3A1&mode=design&t=1JdZ9MvMgEsx5TLr-1)
 
