@@ -20,15 +20,15 @@
   - `#6a8473` (RGB = 106; 132; 115)
   - `#29669c` (RGB = 41; 102; 156)
 
-![Палитра](https://github.com/Handmade-Portal/docs/assets/154837153/61589fa3-68e8-48da-a0d0-498289dfca42)
-
+<img src="https://github.com/Handmade-Portal/docs/assets/154837153/61589fa3-68e8-48da-a0d0-498289dfca42" width="500" height="500">
 
 ***
 # Иконка
 
 PNG-формат:
-![Клубок ПНГ](https://github.com/Handmade-Portal/docs/assets/154837153/074c5b3d-fe5a-46d5-bd98-aeb7bb989a4d)
+
+<img src="https://github.com/Handmade-Portal/docs/assets/154837153/074c5b3d-fe5a-46d5-bd98-aeb7bb989a4d" width="413" height="605">
 
 SVG-формат:
-![Клубок](https://github.com/Handmade-Portal/docs/assets/154837153/225896bb-443c-440b-a9f9-5ab144d2146c)
 
+<img src="https://github.com/Handmade-Portal/docs/assets/154837153/9e13300a-1e23-4b8d-b1b1-bc5c2276f9d4" width="413" height="605">
