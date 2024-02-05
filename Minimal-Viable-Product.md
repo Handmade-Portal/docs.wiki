@@ -14,7 +14,7 @@
 
 # Общая структура продукта
 
-<img src="https://github.com/Handmade-Portal/docs/assets/86362529/2e7ef250-b467-4397-b726-9394a673561c" style="height: 100px; width:100px;"/>
+<img src="https://github.com/Handmade-Portal/docs/assets/86362529/2e7ef250-b467-4397-b726-9394a673561c" style="height: 100; width:100;"/>
 
 # Требование к клиентской части
 
