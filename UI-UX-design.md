@@ -32,3 +32,7 @@ PNG-формат:
 SVG-формат:
 
 <img src="https://github.com/Handmade-Portal/docs/assets/154837153/9e13300a-1e23-4b8d-b1b1-bc5c2276f9d4" width="413" height="605">
+
+# Иерархия страниц
+
+<img src="https://github.com/Handmade-Portal/docs/assets/154837153/4f031df2-1162-4ab3-bb2b-394d15e5469c" width="700" height="800">
