@@ -9,6 +9,6 @@ Handmade-Portal Technical Stack:
 ### Frontend
 * Programming languages: [HTML](https://developer.mozilla.org/ru/docs/Learn/HTML), [TS](https://www.typescriptlang.org/docs/), [CSS](https://developer.mozilla.org/en-US/docs/Web/CSS) is a standart stack for frontend development.
 * Metodology: [BEM](https://ru.bem.info/methodology/quick-start/) is a methodology that allows you to structure both directories and code as clearly as possible
-* Framework used for TS: [Vue3](https://ru.vuejs.org/v2/guide/) 
+* Framework used for TS: [Vue3](https://ru.vuejs.org/v2/guide/) with [Composition API](https://vuejs.org/guide/extras/composition-api-faq.html)
 is a one of the most popular frameworks for JS and TS.
 * Preprocessor for CSS: [SASS/SCSS](https://sass-lang.com/guide/) is a preprocessor that helps well to structure classes inside a file
