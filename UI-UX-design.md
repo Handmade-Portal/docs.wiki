@@ -1,6 +1,6 @@
 # Макет в Figma
 
-[Ссылка на макет](https://www.figma.com/file/kaNDpa2W2Ct81aVAnTiRh8/Basic-Structure?type=design&node-id=0%3A1&mode=design&t=1JdZ9MvMgEsx5TLr-1)
+[Ссылка на макет](https://www.figma.com/file/r3YdTnsXqdtS18szW73MQ4/SS?type=design&node-id=1%3A333&mode=design&t=KZS9kCLkeEmaLjJu-1)
 
 # Цветовая палитра
 
