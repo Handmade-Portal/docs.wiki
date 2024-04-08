@@ -23,6 +23,20 @@
 <img src="https://github.com/Handmade-Portal/docs/assets/154837153/61589fa3-68e8-48da-a0d0-498289dfca42" width="500" height="500">
 
 ***
+# Шрифты
+
+- Шрифт для использования в заголовках:
+  - `Dela Gothic One (Regular)` https://fonts.google.com/specimen/Dela+Gothic+One?stroke=Sans+Serif&subset=cyrillic&noto.script=Cyrl&query=Dela+Gothic+One
+
+- Шрифт основного текста:
+  - `Unbounded (Light)` https://fonts.google.com/specimen/Unbounded?stroke=Sans+Serif&subset=cyrillic&noto.script=Cyrl&query=Unbounded+
+
+- Шрифт для использования в блоке контактной информации, настройках личного кабинета и т.д.:
+  - `Wix Madefor Display (Regular)` https://fonts.google.com/specimen/Wix+Madefor+Display?stroke=Sans+Serif&subset=cyrillic&noto.script=Cyrl&query=Wix+Madefor+Display+
+
+<img src="https://github.com/Handmade-Portal/docs/assets/154837153/e461f268-014c-47ee-9217-d5d5861a6a97" width="500" height="500">
+
+***
 # Иконка
 
 PNG-формат:
