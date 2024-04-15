@@ -26,15 +26,13 @@
 # Шрифты
 
 - Шрифт для использования в заголовках:
-  - `Dela Gothic One (Regular)` https://fonts.google.com/specimen/Dela+Gothic+One?stroke=Sans+Serif&subset=cyrillic&noto.script=Cyrl&query=Dela+Gothic+One
+  - `Skifer (Regular)` https://fontesk.com/skifer-font/
 
 - Шрифт основного текста:
-  - `Unbounded (Light)` https://fonts.google.com/specimen/Unbounded?stroke=Sans+Serif&subset=cyrillic&noto.script=Cyrl&query=Unbounded+
+  - `Unbounded (Light + Medium)` https://fonts.google.com/specimen/Unbounded?stroke=Sans+Serif&subset=cyrillic&noto.script=Cyrl&query=Unbounded+
 
-- Шрифт для использования в блоке контактной информации, настройках личного кабинета и т.д.:
-  - `Wix Madefor Display (Regular)` https://fonts.google.com/specimen/Wix+Madefor+Display?stroke=Sans+Serif&subset=cyrillic&noto.script=Cyrl&query=Wix+Madefor+Display+
 
-<img src="https://github.com/Handmade-Portal/docs/assets/154837153/e461f268-014c-47ee-9217-d5d5861a6a97" width="500" height="500">
+<img src="https://github.com/Handmade-Portal/docs/assets/154837153/edf6c846-ace4-40a9-8a3a-6b7d2508a920" width="500" height="500">
 
 ***
 # Иконка
